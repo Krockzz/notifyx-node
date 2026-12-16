@@ -30,5 +30,17 @@
   "license": "MIT",
   "publishConfig": {
     "access": "public"
-  }
+  },
+
+
+
+"repository": {
+  "type": "git",
+  "url": "https://github.com/Krockzz/notifyx-node.git"
+},
+"homepage": "https://github.com/Krockzz/notifyx-node#readme",
+"bugs": {
+  "url": "https://github.com/Krockzz/notifyx-node/issues"
+}
+
 }
